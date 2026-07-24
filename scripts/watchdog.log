@@ -1,0 +1,8 @@
+=== watchdog test ===
+03:10:58 spawned pid 32884
+03:11:01 t+3s page url: vscode-file://vscode-app/d:/LeStoreDownload/TRAEWork/resources/app/out
+03:11:01 t+3s ws connected, evaluating...
+03:11:06 t+3s EVAL FAIL: WebSocket connection closed
+03:11:06 t+3s probe FAIL: WebSocket is not open: readyState 3 (CLOSED)
+03:11:06 TRAE EXIT code 0
+03:11:09 t+6s fetch fail: ECONNREFUSED

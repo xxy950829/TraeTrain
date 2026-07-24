@@ -1,0 +1,105 @@
+{
+  "id": "rooftop-outdoor",
+  "name": "天台·户外",
+  "version": "1.0.0",
+  "author": "Trae Skin",
+  "description": "天台户外场景照片背景",
+  "type": "light",
+  "effects": {
+    "background": {
+      "global": {
+        "enabled": true,
+        "colors": [
+          "#fff5f0",
+          "#ffe8e0",
+          "#ffd9cc"
+        ],
+        "opacity": 1,
+        "image": {
+          "src": "assets/bg.jpg",
+          "opacity": 1,
+          "size": "cover",
+          "position": "center"
+        }
+      },
+      "main-panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 250, 248, 0.04)",
+          "rgba(255, 242, 236, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "menubar": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 250, 248, 0.04)",
+          "rgba(255, 240, 232, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "sidebar": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 248, 245, 0.04)",
+          "rgba(255, 238, 230, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 252, 250, 0.04)",
+          "rgba(255, 244, 238, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "titlebar": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 250, 248, 0.04)",
+          "rgba(255, 240, 232, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "task-panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 248, 245, 0.04)",
+          "rgba(255, 238, 230, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "chat-panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(255,255,255,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "main-area": {
+        "enabled": true,
+        "colors": [
+          "rgba(255,255,255,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      }
+    },
+    "animations": {
+      "enabled": false,
+      "type": "none"
+    }
+  },
+  "theme": {
+    "label": "Trae Skin: 天台·户外",
+    "baseTheme": "Default Light+"
+  }
+}

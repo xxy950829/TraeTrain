@@ -1,0 +1,7 @@
+=== start 2026-07-24T03:08:23.258Z
+fetching targets...
+CATCH fetch failed TypeError: fetch failed
+    at node:internal/deps/undici/undici:14976:13
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\Hibiscus\Desktop\也要生活呀\space\TraeTrain\scripts\cdp-ping-edge.js:15:23
+EXIT code=1

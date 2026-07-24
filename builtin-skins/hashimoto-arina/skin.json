@@ -1,0 +1,81 @@
+{
+  "id": "hashimoto-arina",
+  "name": "桥本有菜 粉色浪漫",
+  "version": "1.0.0",
+  "author": "Trae Skin",
+  "description": "粉色浪漫主题，玫瑰装饰 + 飘落花瓣动画",
+  "type": "light",
+  "effects": {
+    "background": {
+      "global": {
+        "enabled": true,
+        "colors": [
+          "#fff5fa",
+          "#ffe6f2",
+          "#ffd9eb"
+        ],
+        "opacity": 1.0,
+        "image": {
+          "src": "assets/bg-global.svg",
+          "opacity": 1.0,
+          "size": "cover"
+        }
+      },
+      "menubar": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 240, 250, 0.04)",
+          "rgba(255, 230, 242, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "sidebar": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 235, 245, 0.04)",
+          "rgba(255, 225, 240, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(255, 250, 252, 0.04)",
+          "rgba(255, 240, 250, 0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "chat-panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(255,255,255,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "main-area": {
+        "enabled": true,
+        "colors": [
+          "rgba(255,255,255,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      }
+    },
+    "animations": {
+      "enabled": true,
+      "type": "gradient-shift",
+      "duration": 12
+    }
+  },
+  "theme": {
+    "label": "Trae Skin: Hashimoto Arina",
+    "baseTheme": "Default Light+"
+  },
+  "shell": {
+    "extraCss": "body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 999999; background-image: radial-gradient(circle at 10% -10%, #ffb6c1 0 5px, transparent 6px), radial-gradient(circle at 30% -8%, #ffc0cb 0 4px, transparent 5px), radial-gradient(circle at 50% -5%, #ffb6c1 0 6px, transparent 7px), radial-gradient(circle at 70% -12%, #ffc0cb 0 4px, transparent 5px), radial-gradient(circle at 90% -8%, #ffb6c1 0 5px, transparent 6px); background-size: 500px 500px; background-repeat: repeat; opacity: 0.65; animation: trae-skin-petals-fall 14s linear infinite; } @keyframes trae-skin-petals-fall { from { background-position: 0 -500px, 0 -500px, 0 -500px, 0 -500px, 0 -500px; } to { background-position: 0 100vh, 0 100vh, 0 100vh, 0 100vh, 0 100vh; } }"
+  }
+}

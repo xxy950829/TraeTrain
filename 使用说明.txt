@@ -1,0 +1,36 @@
+Trae Skin — 桌面一键启动版
+================================
+
+【首次使用】
+1. 双击「安装桌面快捷方式.bat」→ 桌面会出现 "Trae Skin" 图标（只需执行一次）。
+
+【日常启动】
+- 双击桌面 "Trae Skin" 图标，或直接双击本目录的 TraeSkin.vbs
+- 启动后：
+  · Trae Work 会以 CDP 调试模式自动打开
+  · 系统托盘出现 "Trae Skin" 图标（右键可切换皮肤 / 还原 / 打开面板）
+  · 浏览器可访问 http://localhost:9224 管理皮肤（托盘菜单也可打开）
+  · 上次使用的皮肤会自动恢复
+
+【调试模式】
+- 双击 TraeSkin.bat 会显示控制台窗口并输出日志到 trae-skin.log（排错用）
+
+【命令行】
+- bin\node.exe dist\main.js list          列出所有皮肤
+- bin\node.exe dist\main.js switch <id>   切换皮肤
+- bin\node.exe dist\main.js restore       还原原始外观
+
+【重要：安全软件白名单】
+本机装有奇安信天擎（QaxEngManager / TQDefender），会拦截 CDP 调试注入。
+若启动后皮肤未生效、Trae Work 闪退，请在奇安信控制台将以下两个程序加入白名单/信任区：
+  1. 本目录 bin\node.exe
+  2. D:\LeStoreDownload\TRAEWork\TRAE SOLO CN.exe
+
+【目录结构】
+  TraeSkin.vbs              无窗口启动入口（推荐）
+  TraeSkin.bat              带控制台启动入口（调试）
+  安装桌面快捷方式.bat       一次性创建桌面图标
+  bin\node.exe              自带 Node 运行时（无需另装）
+  dist\                     编译后的程序
+  builtin-skins\            内置皮肤包（9 套）
+  trae-skin.log             运行日志

@@ -1,0 +1,77 @@
+{
+  "id": "midnight-aurora",
+  "name": "午夜极光",
+  "version": "1.0.0",
+  "author": "Trae Skin",
+  "description": "深紫极光渐变背景，冷色调科幻氛围",
+  "type": "dark",
+  "effects": {
+    "background": {
+      "editor": {
+        "enabled": true,
+        "colors": [
+          "#1a1a2e",
+          "#16213e",
+          "#0f3460"
+        ],
+        "opacity": 0.18,
+        "blur": 2,
+        "image": {
+          "src": "assets/bg-editor.svg",
+          "opacity": 0.22,
+          "size": "cover"
+        }
+      },
+      "sidebar": {
+        "enabled": true,
+        "colors": [
+          "#0f3460",
+          "#16213e"
+        ],
+        "opacity": 0.5
+      },
+      "panel": {
+        "enabled": true,
+        "colors": [
+          "#16213e",
+          "#0f3460"
+        ],
+        "opacity": 0.5
+      },
+      "titlebar": {
+        "enabled": true,
+        "colors": [
+          "#1a1a2e",
+          "#16213e",
+          "#0f3460"
+        ],
+        "opacity": 0.9
+      },
+      "chat-panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(0,0,0,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "main-area": {
+        "enabled": true,
+        "colors": [
+          "rgba(0,0,0,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      }
+    },
+    "animations": {
+      "enabled": true,
+      "type": "gradient-shift",
+      "duration": 8
+    }
+  },
+  "theme": {
+    "label": "Trae Skin: Midnight Aurora",
+    "baseTheme": "Default Dark+"
+  }
+}

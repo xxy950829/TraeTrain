@@ -1,0 +1,79 @@
+{
+  "id": "sakura-dream",
+  "name": "樱花梦",
+  "version": "1.0.0",
+  "author": "Trae Skin",
+  "description": "粉色浪漫渐变，柔光毛玻璃质感",
+  "type": "dark",
+  "effects": {
+    "background": {
+      "editor": {
+        "enabled": true,
+        "colors": [
+          "#3d2b3d",
+          "#6d3b6d",
+          "#c98da0"
+        ],
+        "opacity": 0.2,
+        "blur": 3,
+        "image": {
+          "src": "assets/bg-editor.svg",
+          "opacity": 0.3,
+          "size": "cover"
+        }
+      },
+      "sidebar": {
+        "enabled": true,
+        "colors": [
+          "#6d3b6d",
+          "#3d2b3d"
+        ],
+        "opacity": 0.5
+      },
+      "panel": {
+        "enabled": true,
+        "colors": [
+          "#3d2b3d",
+          "#6d3b6d"
+        ],
+        "opacity": 0.5
+      },
+      "titlebar": {
+        "enabled": true,
+        "colors": [
+          "#6d3b6d",
+          "#c98da0",
+          "#3d2b3d"
+        ],
+        "opacity": 0.9
+      },
+      "chat-panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(0,0,0,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "main-area": {
+        "enabled": true,
+        "colors": [
+          "rgba(0,0,0,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      }
+    },
+    "animations": {
+      "enabled": false,
+      "type": "none"
+    }
+  },
+  "theme": {
+    "label": "Trae Skin: Sakura Dream",
+    "baseTheme": "Default Dark+"
+  },
+  "shell": {
+    "extraCss": "body::after { content: ''; position: fixed; inset: 0; pointer-events: none; z-index: 9999; background-image: radial-gradient(circle at 10% 0%, #f4a6c0 0 6px, transparent 7px), radial-gradient(circle at 25% 0%, #f8c3d6 0 5px, transparent 6px), radial-gradient(circle at 45% 0%, #f4a6c0 0 7px, transparent 8px), radial-gradient(circle at 65% 0%, #f8c3d6 0 5px, transparent 6px), radial-gradient(circle at 85% 0%, #f4a6c0 0 6px, transparent 7px), radial-gradient(circle at 35% 0%, #f8c3d6 0 4px, transparent 5px), radial-gradient(circle at 75% 0%, #f4a6c0 0 5px, transparent 6px); background-size: 400px 400px; background-repeat: repeat; opacity: 0.55; animation: trae-skin-petals-fall 12s linear infinite; } @keyframes trae-skin-petals-fall { from { background-position: 0 -400px, 0 -400px, 0 -400px, 0 -400px, 0 -400px, 0 -400px, 0 -400px; } to { background-position: 0 100vh, 0 100vh, 0 100vh, 0 100vh, 0 100vh, 0 100vh, 0 100vh; } }"
+  }
+}

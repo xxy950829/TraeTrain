@@ -1,0 +1,77 @@
+{
+  "id": "deep-ocean",
+  "name": "深海",
+  "version": "1.0.0",
+  "author": "Trae Skin",
+  "description": "蓝色静谧海洋渐变，深沉专注",
+  "type": "dark",
+  "effects": {
+    "background": {
+      "editor": {
+        "enabled": true,
+        "colors": [
+          "#001f3f",
+          "#003366",
+          "#005b96"
+        ],
+        "opacity": 0.2,
+        "blur": 2,
+        "image": {
+          "src": "assets/bg-editor.svg",
+          "opacity": 0.35,
+          "size": "cover"
+        }
+      },
+      "sidebar": {
+        "enabled": true,
+        "colors": [
+          "#001f3f",
+          "#003366"
+        ],
+        "opacity": 0.5
+      },
+      "panel": {
+        "enabled": true,
+        "colors": [
+          "#003366",
+          "#001f3f"
+        ],
+        "opacity": 0.5
+      },
+      "titlebar": {
+        "enabled": true,
+        "colors": [
+          "#001f3f",
+          "#005b96",
+          "#003366"
+        ],
+        "opacity": 0.9
+      },
+      "chat-panel": {
+        "enabled": true,
+        "colors": [
+          "rgba(0,0,0,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      },
+      "main-area": {
+        "enabled": true,
+        "colors": [
+          "rgba(0,0,0,0.04)"
+        ],
+        "opacity": 0.05,
+        "blur": 0
+      }
+    },
+    "animations": {
+      "enabled": true,
+      "type": "gradient-shift",
+      "duration": 10
+    }
+  },
+  "theme": {
+    "label": "Trae Skin: Deep Ocean",
+    "baseTheme": "Default Dark+"
+  }
+}
