@@ -1,4 +1,4 @@
-import { spawn, execSync, exec } from 'child_process';
+import { spawn, execSync } from 'child_process';
 import * as net from 'net';
 import { CdpEngine, waitCdpReady } from './core/cdpEngine';
 import { ThemeEngine } from './core/themeEngine';
@@ -6,6 +6,7 @@ import { SkinManager } from './core/skinManager';
 import { startWebPanel } from './ui/webServer';
 import { createTray } from './ui/tray';
 import { loadConfig, ensureDirs } from './utils/fileUtils';
+import { openPanelWindow } from './utils/openWindow';
 import {
   CDP_PORT_CANDIDATES,
   CDP_READY_TIMEOUT_MS,
@@ -116,18 +117,12 @@ async function main(): Promise<void> {
   startWebPanel(manager, webPort);
   await createTray(manager, webPort);
 
-  // 一键启动的核心体验：自动在默认浏览器打开 Web 皮肤面板，
+  // 一键启动的核心体验：自动以桌面应用窗口打开皮肤面板，
   // 让用户看到 9 套皮肤的真实预览图并能一键切换（托盘在 Windows 经常被忽略）
   setTimeout(() => {
     const url = `http://localhost:${webPort}`;
     console.log(`打开皮肤面板: ${url}`);
-    if (process.platform === 'win32') {
-      exec(`start "" "${url}"`);
-    } else if (process.platform === 'darwin') {
-      exec(`open "${url}"`);
-    } else {
-      exec(`xdg-open "${url}"`);
-    }
+    openPanelWindow(url);
   }, 600);
 
   console.log('Trae Skin 已就绪：托盘 + Web 面板已启动');

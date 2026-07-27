@@ -1,5 +1,5 @@
-import { exec } from 'child_process';
 import { SkinManager } from '../core/skinManager';
+import { openPanelWindow } from '../utils/openWindow';
 
 export interface TrayHandle {
   update(currentName: string): void;
@@ -72,7 +72,7 @@ export async function createTray(manager: SkinManager, webPort: number): Promise
     tray.onClick((action: any) => {
       const id = action?.item?.id;
       if (id === 0) {
-        exec(`start "" "http://localhost:${webPort}"`);
+        openPanelWindow(`http://localhost:${webPort}`);
       } else if (id === 1) {
         manager.restore().then(refresh).catch(console.error);
       } else if (id >= 100) {

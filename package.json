@@ -5,6 +5,7 @@
   "license": "MIT",
   "scripts": {
     "launch": "ts-node src/launcher.ts",
+    "build": "tsc && node scripts/copy-web-assets.js",
     "start": "ts-node src/main.ts",
     "list": "ts-node src/main.ts list",
     "switch": "ts-node src/main.ts switch",

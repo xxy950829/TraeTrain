@@ -1,7 +1,7 @@
 "use strict";
 Object.defineProperty(exports, "__esModule", { value: true });
 exports.createTray = createTray;
-const child_process_1 = require("child_process");
+const openWindow_1 = require("../utils/openWindow");
 async function createTray(manager, webPort) {
     let SysTray = null;
     try {
@@ -67,7 +67,7 @@ async function createTray(manager, webPort) {
         tray.onClick((action) => {
             const id = action?.item?.id;
             if (id === 0) {
-                (0, child_process_1.exec)(`start "" "http://localhost:${webPort}"`);
+                (0, openWindow_1.openPanelWindow)(`http://localhost:${webPort}`);
             }
             else if (id === 1) {
                 manager.restore().then(refresh).catch(console.error);

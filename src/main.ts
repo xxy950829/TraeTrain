@@ -5,6 +5,7 @@ import { startWebPanel } from './ui/webServer';
 import { createTray } from './ui/tray';
 import { isCdpReady } from './utils/cdpClient';
 import { loadSkinsFromDir } from './utils/fileUtils';
+import { openPanelWindow } from './utils/openWindow';
 import { BUILTIN_SKINS_DIR, IMPORTED_SKINS_DIR, CDP_PORT_CANDIDATES, WEB_PANEL_PORT } from './models/constants';
 
 async function findActiveCdpPort(): Promise<number | null> {
@@ -90,14 +91,11 @@ async function main(): Promise<void> {
       const webPort = config.webPanelPort || WEB_PANEL_PORT;
       startWebPanel(manager, webPort);
       await createTray(manager, webPort);
-      // 自动打开浏览器到皮肤面板
+      // 自动以桌面应用窗口打开皮肤面板
       setTimeout(() => {
         const url = `http://localhost:${webPort}`;
         console.log(`打开皮肤面板: ${url}`);
-        const { exec } = require('child_process');
-        if (process.platform === 'win32') exec(`start "" "${url}"`);
-        else if (process.platform === 'darwin') exec(`open "${url}"`);
-        else exec(`xdg-open "${url}"`);
+        openPanelWindow(url);
       }, 600);
       console.log('面板已启动，按 Ctrl+C 退出');
       process.on('SIGINT', async () => {

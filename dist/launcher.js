@@ -41,6 +41,7 @@ const skinManager_1 = require("./core/skinManager");
 const webServer_1 = require("./ui/webServer");
 const tray_1 = require("./ui/tray");
 const fileUtils_1 = require("./utils/fileUtils");
+const openWindow_1 = require("./utils/openWindow");
 const constants_1 = require("./models/constants");
 function isPortFree(port) {
     return new Promise((resolve) => {
@@ -138,20 +139,12 @@ async function main() {
     const webPort = config.webPanelPort || constants_1.WEB_PANEL_PORT;
     (0, webServer_1.startWebPanel)(manager, webPort);
     await (0, tray_1.createTray)(manager, webPort);
-    // 一键启动的核心体验：自动在默认浏览器打开 Web 皮肤面板，
+    // 一键启动的核心体验：自动以桌面应用窗口打开皮肤面板，
     // 让用户看到 9 套皮肤的真实预览图并能一键切换（托盘在 Windows 经常被忽略）
     setTimeout(() => {
         const url = `http://localhost:${webPort}`;
         console.log(`打开皮肤面板: ${url}`);
-        if (process.platform === 'win32') {
-            (0, child_process_1.exec)(`start "" "${url}"`);
-        }
-        else if (process.platform === 'darwin') {
-            (0, child_process_1.exec)(`open "${url}"`);
-        }
-        else {
-            (0, child_process_1.exec)(`xdg-open "${url}"`);
-        }
+        (0, openWindow_1.openPanelWindow)(url);
     }, 600);
     console.log('Trae Skin 已就绪：托盘 + Web 面板已启动');
     process.on('SIGINT', async () => {
